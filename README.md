@@ -28,15 +28,7 @@ Her yama ayrı bir sürüm (release) olarak yayımlanır; dosyalar doğrudan Git
 **Kaldırmak için:** arşivdeki `KALDIR.bat` dosyasını çalıştır ya da Steam'de oyuna sağ tıklayıp
 **Özellikler › Yüklü Dosyalar › Oyun dosyalarının bütünlüğünü doğrula** de.
 
-## 🔐 Dosya doğrulama
-
-Her sürümün notunda arşivin **SHA-256** özeti yazar. İndirdiğin dosyanın bozulmadığını PowerShell'de şöyle kontrol edebilirsin:
-
-```powershell
-Get-FileHash ".\Moral-Dilemma-The-Interview-Turkce-Yama-v1.0.zip" -Algorithm SHA256
-```
-
-Çıkan değer sürüm notundakiyle aynı olmalı. Yamaları yalnız bu depodan ya da sakuraceviri.com'dan indir.
+Yamaları yalnız bu depodan ya da sakuraceviri.com'dan indir.
 
 ## 💌 İstek ve hata bildirimi
 
