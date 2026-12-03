@@ -18,6 +18,7 @@ Her yama ayrı bir sürüm (release) olarak yayımlanır; dosyalar doğrudan Git
 | **Order of the Sinking Star** | 1.0 | Steam · 9 Ekim 2026 | 164 KB | [Sayfası](https://sakuraceviri.com/oyun/order-of-the-sinking-star) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/order-of-the-sinking-star-v1.0) |
 | **Legion Was Here** | 1.0 | Steam · 0.7.1.8 (27 Ekim 2026) | 280 MB | [Sayfası](https://sakuraceviri.com/oyun/legion-was-here) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/legion-was-here-v1.0) |
 | **ROB RUN** | 1.0.6 | Steam · 2 Aralık 2026 (yapı 27096853) | 10,8 MB | [Sayfası](https://sakuraceviri.com/oyun/rob-run) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/rob-run-v1.0.6) |
+| **One Million Coins** | 1.0 | Steam · 3 Aralık 2026 (yapı 26508511) | 45,2 MB | [Sayfası](https://sakuraceviri.com/oyun/one-million-coins) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/one-million-coins-v1.0) |
 
 ### Resmî Türkçe olanlar
 
