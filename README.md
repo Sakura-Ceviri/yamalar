@@ -15,7 +15,17 @@ Her yama ayrı bir sürüm (release) olarak yayımlanır; dosyalar doğrudan Git
 
 | Oyun | Yama sürümü | Uyumlu oyun sürümü | Boyut | İndir |
 |---|---|---|---|---|
-| **Moral Dilemma: The Interview** | 1.0 | Steam · Eylül 2026 | 148 MB | [Sayfası](https://sakuraceviri.com/oyun/moral-dilemma-the-interview) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/moral-dilemma-the-interview-v1.0) |
+| **Order of the Sinking Star** | 1.0 | Steam · 9 Ekim 2026 | 164 KB | [Sayfası](https://sakuraceviri.com/oyun/order-of-the-sinking-star) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/order-of-the-sinking-star-v1.0) |
+| **Legion Was Here** | 1.0 | Steam · 0.7.1.8 (27 Ekim 2026) | 280 MB | [Sayfası](https://sakuraceviri.com/oyun/legion-was-here) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/legion-was-here-v1.0) |
+| **ROB RUN** | 1.0.6 | Steam · 2 Aralık 2026 (yapı 27096853) | 10,8 MB | [Sayfası](https://sakuraceviri.com/oyun/rob-run) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/rob-run-v1.0.6) |
+
+### Resmî Türkçe olanlar
+
+Bu oyunların Türkçesi artık oyunun kendisinde; Türkçeyi oyunun dil ayarlarından seçebilirsin. Yama indirmeleri bu yüzden kapatıldı.
+
+- **Moral Dilemma: The Interview**: [sayfası](https://sakuraceviri.com/oyun/moral-dilemma-the-interview)
+- **PROFITS 2167**: [sayfası](https://sakuraceviri.com/oyun/profits-2167) (Türkçe oyunun bir sonraki güncellemesiyle geliyor)
+- **Playrooms**: [sayfası](https://sakuraceviri.com/oyun/playrooms)
 
 ## 🛠️ Genel kurulum
 
@@ -25,8 +35,9 @@ Her yama ayrı bir sürüm (release) olarak yayımlanır; dosyalar doğrudan Git
 4. Kurulum aracı oyun klasörünü kendisi bulur; bulamazsa Steam'de oyuna sağ tıklayıp
    **Yönet › Yerel dosyalara göz at** ile açılan klasörün yolunu yapıştır.
 
-**Kaldırmak için:** arşivdeki `KALDIR.bat` dosyasını çalıştır ya da Steam'de oyuna sağ tıklayıp
-**Özellikler › Yüklü Dosyalar › Oyun dosyalarının bütünlüğünü doğrula** de.
+**Kaldırmak için:** arşivdeki `KALDIR.bat` dosyasını çalıştır. Oyun klasörüne kurulan yamalarda Steam'de oyuna sağ tıklayıp
+**Özellikler › Yüklü Dosyalar › Oyun dosyalarının bütünlüğünü doğrula** demek de yeterli. (ROB RUN gibi oyun klasörüne yazmayan yamalar
+bu yolla silinmez; onlarda `KALDIR.bat` kullan.)
 
 Yamaları yalnız bu depodan ya da sakuraceviri.com'dan indir.
 
