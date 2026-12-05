@@ -17,9 +17,11 @@ Her yama ayrı bir sürüm (release) olarak yayımlanır; dosyalar doğrudan Git
 |---|---|---|---|---|
 | **Order of the Sinking Star** | 1.0 | Steam · 9 Ekim 2026 | 164 KB | [Sayfası](https://sakuraceviri.com/oyun/order-of-the-sinking-star) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/order-of-the-sinking-star-v1.0) |
 | **Legion Was Here** | 1.0 | Steam · 0.7.1.8 (27 Ekim 2026) | 280 MB | [Sayfası](https://sakuraceviri.com/oyun/legion-was-here) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/legion-was-here-v1.0) |
-| **ROB RUN** | 1.0.8 | Steam · 4 Aralık 2026 akşam (yapı 27148287) | 10,8 MB | [Sayfası](https://sakuraceviri.com/oyun/rob-run) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/rob-run-v1.0.8) |
+| **ROB RUN** ⚠️ | 1.0.9 | Steam · 4 Aralık 2026 akşam (yapı 27148287) | 10,8 MB | [Sayfası](https://sakuraceviri.com/oyun/rob-run) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/rob-run-v1.0.9) |
 | **One Million Coins** | 1.0 | Steam · 3 Aralık 2026 (yapı 26508511) | 45,2 MB | [Sayfası](https://sakuraceviri.com/oyun/one-million-coins) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/one-million-coins-v1.0) |
 | **Alien Morgue** | 1.0 | Steam · 4 Aralık 2026 (yapı 22395995) | 32,2 MB | [Sayfası](https://sakuraceviri.com/oyun/alien-morgue) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/alien-morgue-v1.0) |
+
+> ⚠️ **ROB RUN:** Oyun Easy Anti-Cheat kullanır. Bu yamayı kullanan bazı oyuncuların hesabına yasak (ban) geldiği bildirildi. Yamayı kurmak ve kullanmak tamamen senin sorumluluğundadır; hesabına gelebilecek yasaklardan Sakura Çeviri sorumlu tutulamaz.
 
 ### Resmî Türkçe olanlar
 
