@@ -21,6 +21,7 @@ Her yama ayrı bir sürüm (release) olarak yayımlanır; dosyalar doğrudan Git
 | **One Million Coins** | 1.0 | Steam · 3 Aralık 2026 (yapı 26508511) | 45,2 MB | [Sayfası](https://sakuraceviri.com/oyun/one-million-coins) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/one-million-coins-v1.0) |
 | **Alien Morgue** | 1.0 | Steam · 4 Aralık 2026 (yapı 22395995) | 32,2 MB | [Sayfası](https://sakuraceviri.com/oyun/alien-morgue) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/alien-morgue-v1.0) |
 | **Bills Must Be Paid** | 1.0 | Steam · 15 Aralık 2026 (yapı 24759944) | 55,6 MB | [Sayfası](https://sakuraceviri.com/oyun/bills-must-be-paid) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/bills-must-be-paid-v1.0) |
+| **How Many Tickets Does It Take To Win The Lottery?** | 1.0 | Steam · 23 Kasım 2026 (yapı 26855598) | 2,9 MB | [Sayfası](https://sakuraceviri.com/oyun/how-many-tickets) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/how-many-tickets-v1.0) |
 
 > ¹ **ROB RUN:** Oyunun 8 Aralık 2026 güncellemesi yamayı çalışmaz hâle getirdi (oyun artık yalnız kendi klasöründeki dosyaları okuyor; o klasöre yazmak Easy Anti-Cheat'e takılır). İndirme şimdilik kapalı.
 >
