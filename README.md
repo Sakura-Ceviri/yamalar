@@ -24,6 +24,7 @@ Her yama ayrı bir sürüm (release) olarak yayımlanır; dosyalar doğrudan Git
 | **How Many Tickets Does It Take To Win The Lottery?** | 1.0 | Steam · 23 Kasım 2026 (yapı 26855598) | 2,9 MB | [Sayfası](https://sakuraceviri.com/oyun/how-many-tickets) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/how-many-tickets-v1.0) |
 | **The Ouroboros King** | 1.0 | Steam · 26 Eylül 2024 (yapı 15834273) | 1,6 MB | [Sayfası](https://sakuraceviri.com/oyun/the-ouroboros-king) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/the-ouroboros-king-v1.0) |
 | **No Blink Allowed** | 1.0 | Steam · 1.0.2, 11 Aralık 2026 (yapı 27313501) | 124,7 MB | [Sayfası](https://sakuraceviri.com/oyun/no-blink-allowed) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/no-blink-allowed-v1.0) |
+| **Coffee Break** | 1.0 | Steam · 2 Aralık 2024 (yapı 16604512) | 8,4 MB | [Sayfası](https://sakuraceviri.com/oyun/coffee-break) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/coffee-break-v1.0) |
 
 > ¹ **ROB RUN:** Oyunun 8 Aralık 2026 güncellemesi yamayı çalışmaz hâle getirdi (oyun artık yalnız kendi klasöründeki dosyaları okuyor; o klasöre yazmak Easy Anti-Cheat'e takılır). İndirme şimdilik kapalı.
 >
