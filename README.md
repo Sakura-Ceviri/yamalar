@@ -15,6 +15,7 @@ Her yama ayrı bir sürüm (release) olarak yayımlanır; dosyalar doğrudan Git
 
 | Oyun | Yama sürümü | Uyumlu oyun sürümü | Boyut | İndir |
 |---|---|---|---|---|
+| **DELTARUNE** (Bölüm 1-5) | 1.0 | Steam · tam sürüm, 31 Temmuz 2026 (yapı 24484059) | 37,2 MB | [Sayfası](https://sakuraceviri.com/oyun/deltarune) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/deltarune-v1.0) |
 | **Order of the Sinking Star** | 1.0.1 | Steam · 9 Ekim 2026 | 164 KB | [Sayfası](https://sakuraceviri.com/oyun/order-of-the-sinking-star) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/order-of-the-sinking-star-v1.0.1) |
 | **Legion Was Here** | 1.0.1 | Steam · 0.7.1.8 (27 Ekim 2026) | 280 MB | [Sayfası](https://sakuraceviri.com/oyun/legion-was-here) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/legion-was-here-v1.0.1) |
 | **ROB RUN** ⚠️ | 1.0.9 | Steam · 4 Aralık 2026 akşam (yapı 27148287) | 10,8 MB | [Sayfası](https://sakuraceviri.com/oyun/rob-run) · İndirme kapalı¹ |
