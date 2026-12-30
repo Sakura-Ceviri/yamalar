@@ -28,6 +28,7 @@ Her yama ayrı bir sürüm (release) olarak yayımlanır; dosyalar doğrudan Git
 | **Coffee Break** | 1.0 | Steam · 2 Aralık 2024 (yapı 16604512) | 8,4 MB | [Sayfası](https://sakuraceviri.com/oyun/coffee-break) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/coffee-break-v1.0) |
 | **Fortune Mill** | 1.0 | Steam · 12 Haziran 2026 (yapı 23705722) | 309 KB | [Sayfası](https://sakuraceviri.com/oyun/fortune-mill) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/fortune-mill-v1.0) |
 | **Beyond The Blight** | 1.0 | Steam · 1.1.1, 9 Aralık 2026 (yapı 27254462) | 33 KB | [Sayfası](https://sakuraceviri.com/oyun/beyond-the-blight) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/beyond-the-blight-v1.0) |
+| **Kingdom: New Lands** | 1.0 | Steam · 1.2.8 (yapı 4412667) | 55 KB | [Sayfası](https://sakuraceviri.com/oyun/kingdom-new-lands) · [İndir](https://github.com/Sakura-Ceviri/yamalar/releases/tag/kingdom-new-lands-v1.0) |
 
 > ¹ **ROB RUN:** Oyunun 8 Aralık 2026 güncellemesi yamayı çalışmaz hâle getirdi (oyun artık yalnız kendi klasöründeki dosyaları okuyor; o klasöre yazmak Easy Anti-Cheat'e takılır). İndirme şimdilik kapalı.
 >
